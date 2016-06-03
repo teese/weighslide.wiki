@@ -12,7 +12,12 @@ To experiment with various windows, it makes sense to have a flexible program.
 ### Can weighslide be used for signal processing?
 Weighslide has only been tested on small 1D datasets. Currently an output excel file with all windows and a figure of the data is automatically created. The performance will be slow. If you want to try it, grab the code, alter it so the outputs are optional, and create a pull request.
 
-If you do not need a custom window, you should see if the window functions in the scipy signal package suit your needs.
+You should check first if the python scipy signal module has a window that suits your needs.
 
 http://docs.scipy.org/doc/scipy-0.14.0/reference/signal.html
+
 http://docs.scipy.org/doc/scipy-0.14.0/reference/generated/scipy.signal.get_window.html#scipy.signal.get_window
+
+Currently scipy has implemented the following windows (which for some unknown reason all seem to start with the letter "b"):
+
+barthann, bartlett, blackman, blackmanharris, bohman, boxcar, chebwin, cosine, flattop, gaussian, general_gaussian, hamming, hann, kaiser, nuttall, parzen, slepian, triangle	
